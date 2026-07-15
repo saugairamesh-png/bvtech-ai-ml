@@ -1,0 +1,6 @@
+{
+  "name": "B.V AI Lab",
+  "description": "Model Training and Testing Using B.V System - An advanced interactive simulator for data cleaning, EDA, model selection, custom code generation, and neural metrics compilation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
